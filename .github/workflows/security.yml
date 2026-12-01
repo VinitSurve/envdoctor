@@ -50,7 +50,7 @@ jobs:
           python3 .github/scripts/pip_audit_to_sarif.py pip-audit.json pip-audit.sarif
 
       - name: Upload SARIF report
-        uses: github/codeql-action/upload-sarif@6bb031afdd8eb862ea3fc1848194185e076637e5 # v3.28.11
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         if: always()
         with:
           sarif_file: pip-audit.sarif
